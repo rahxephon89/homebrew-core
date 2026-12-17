@@ -16,6 +16,8 @@ class Cpanminus < Formula
 
   depends_on "perl" => :build
 
+  deny_network_access!
+
   def install
     cd "App-cpanminus" if build.head?
 
