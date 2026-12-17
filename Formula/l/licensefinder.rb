@@ -36,6 +36,8 @@ class Licensefinder < Formula
   # Project has had no commits since May 2024, so we patch the gemspec to add it as a dependency.
   patch :DATA
 
+  deny_network_access!
+
   def install
     ENV["GEM_HOME"] = libexec
     system "gem", "build", "license_finder.gemspec"
